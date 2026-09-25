@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.guojishucheng.cn/sitemap.xml
